@@ -1,0 +1,1 @@
+{"description":"The excuse a laptop gives as it dies at one percent battery — one line, spoken before the screen goes black.","license":"MIT","main":"main.ts","name":"the-one-percent-excuse","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
